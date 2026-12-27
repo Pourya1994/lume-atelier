@@ -1,0 +1,27 @@
+# LUMÉ Atelier — Getting Started
+================================
+
+This project is built with pure HTML and CSS. It does not use JavaScript, frameworks, or UI libraries.
+
+## Main Files
+- `index.html`: Contains the semantic page structure and all website content.
+- `styles.css`: Contains all styling, responsive layouts, and CSS-only interactions.
+
+## Running the Project
+1. Extract the `LUME-Atelier` folder from the ZIP archive.
+2. Open `index.html` in your browser. For development, using VS Code Live Server is recommended.
+3. To modify the appearance, edit `styles.css`. To update the content, edit `index.html`.
+4. The personal LinkedIn and Telegram links are located in the footer. Their destinations are defined in the `site-footer` section of `index.html`.
+
+## Image Assets
+In the current version, images are loaded from Pexels URLs. For the final portfolio version, download the selected images from the source pages listed in `docs/ASSET-CREDITS.md`, place them in `assets/images/`, and replace the remote URLs in the HTML/CSS files with local paths.
+
+Do not change a file extension without actually converting the file format.
+
+## Content Disclaimer
+LUMÉ Atelier is a fictional brand and a conceptual portfolio project. Project names, locations, statistics, and testimonial content are illustrative and must not be presented as the actual experience or achievements of a real company.
+
+The `.example` email address is reserved for testing and is not deliverable.
+
+## Technical Limitations
+The website does not include form submissions, payments, user accounts, or server-side processing. These features are intentionally excluded because the project is designed to be implemented using HTML and CSS only.
